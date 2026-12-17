@@ -1,0 +1,12 @@
+# 냥이 만들기 — robots.txt (https://nyangpro.github.io/)
+User-agent: *
+Allow: /
+
+# Google 광고 크롤러 — AdSense 심사와 광고 게재를 위해 페이지 내용을 읽어 갑니다.
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+Sitemap: https://nyangpro.github.io/sitemap.xml
